@@ -1,0 +1,45 @@
+# =====================================================================
+# BodycamFX v2.0 Configuration (Paper / Purpur 26.3 & Folia)
+# =====================================================================
+
+default-mode: "FULL"
+
+ignored-worlds:
+  - "world_limbo"
+
+optics:
+  enabled: true
+  overlay-key: "bodycamfx:misc/bodycam_lens"
+  inject-into-worn-helmets: true
+
+kinematics:
+  enabled: true
+  chest-lag-gain: 0.16
+  spring-return: 0.30
+  stride-sway: 0.40
+  breath-sway: 0.16
+  landing-dip-scale: 1.35
+  damage-flinch-scale: 1.50
+  suspend-when-flying: true
+  extreme-pitch-cutoff: 80.0
+
+flashlight:
+  enabled: true
+  toggle-on-swap-hand: true
+  require-sneak-for-f-toggle: false
+  max-distance: 22.0
+  mid-light-level: 11
+  impact-light-level: 15
+  battery-drain-per-sec: 0.12
+  battery-recharge-per-sec: 0.06
+
+hud:
+  enabled: true
+  update-ticks: 10
+  model-tag: "AXON BODY 4"
+  timezone: "UTC"
+
+acoustics:
+  enabled: true
+  tinnitus-damage-threshold: 4.5
+  chat-ptt-click: true

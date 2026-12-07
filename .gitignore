@@ -1,0 +1,11 @@
+target/
+*.jar
+*.log
+*.mp4
+resourcepack/pack/
+resourcepack/dist/
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.DS_Store

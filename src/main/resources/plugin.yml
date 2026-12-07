@@ -1,0 +1,23 @@
+name: BodycamFX
+version: ${project.version}
+main: com.yunexal.bodycamfx.BodycamPlugin
+api-version: '1.21'
+folia-supported: true
+depend: [packetevents]
+description: BodycamFX v2.0 tactical body-camera engine with clean optics overlay, rotation kinematics, BossBar Axon HUD, and raytraced flashlight for Paper/Purpur 26.3 and Folia
+author: Yunexal Engineering
+
+commands:
+  bodycam:
+    description: Manage BodycamFX mode, optics lens, tactical flashlight, Axon HUD, and battery
+    usage: /bodycam <toggle|mode|light|hud|lens|battery|status|reload>
+    aliases: [bc, bcam, axon]
+    permission: bodycamfx.use
+
+permissions:
+  bodycamfx.use:
+    description: Allows controlling personal BodycamFX mode, lens, HUD, and flashlight
+    default: true
+  bodycamfx.admin:
+    description: Allows setting battery levels and reloading BodycamFX configuration
+    default: op
